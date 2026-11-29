@@ -6,7 +6,7 @@
       "type": "skill-md",
       "description": "当用户使用“拷问”“盘问”“压力测试”等触发短语，或提出方案审查、需求对齐、决策复核时使用。持续盘问每个细节直到达成共识。",
       "url": "https://raw.githubusercontent.com/brightmeows/workflow-skills/main/skills/grilling/SKILL.md",
-      "digest": "sha256:37d9ab995f326a11e1a5dbf7791b290c1a0f746045325ce7adb0b573e9b82867"
+      "digest": "sha256:1d4633b984fc9ab4632a12c05798b76dd22bb60e63cdd9fe9d8ace4c46474492"
     },
     {
       "name": "writing-for-agents",

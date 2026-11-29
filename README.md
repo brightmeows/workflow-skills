@@ -4,7 +4,7 @@
 
 | 技能 | 用途 | 维护参考 |
 |------|------|----------|
-| [grilling](skills/grilling/SKILL.md) | 方案压力测试：持续盘问每个细节直到达成共识 | frontmatter `source` |
+| [grilling](skills/grilling/SKILL.md) | 方案压力测试：持续盘问每个细节直到达成共识 | [维护理由](docs/grilling-rationale.md) |
 | [writing-for-agents](skills/writing-for-agents/SKILL.md) | 给代理写文档的规范：上下文指针、两种负载、信息层级、完成判据 | frontmatter `source` |
 | [ai-taste](skills/ai-taste/SKILL.md) | 中文文本的 AI 味审计：提示词文档与散文两轨，逐条病征带判定动作 | [探针调研](docs/ai-taste-probes.md) |
 | [abstraction-design](skills/abstraction-design/SKILL.md) | 抽象设计与整理：边界按变化划、深模块、错抽象的回退 | [参考与证据](docs/abstraction-design-references.md) |
