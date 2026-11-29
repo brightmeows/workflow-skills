@@ -9,9 +9,9 @@ metadata:
 
 持续盘问用户，直到双方达成共识。把整个过程映射为一棵**设计树（design tree）**：每个决策都会分叉出挂在它之下的子决策。
 
-记录路径固定：默认 `~/.cache/grilling/<workspace-name>/<YYYYMMDD>-<主题-slug>.md`，workspace-name 取当前 git 仓库的目录名，不在仓库里时归入 `personal`，用户没有另行指定时不再询问。
+记录固定写入 `~/.cache/grilling/<workspace-name>/<YYYYMMDD>-<主题-slug>.md`，workspace-name 取当前 git 仓库的目录名，不在仓库里时归入 `personal`；用户没有另行指定时不再询问。
 
-开工前先翻 `~/.cache/grilling/<workspace-name>/` 下的既有记录，按文件名挑与本议题相关的读完，根目录直接放着的记录也一并看。能沿用的敲定决策记为既定前提，与当前事实或目标冲突的旧决策放进第一轮请用户重定。记录只作参考，事实以当前环境为准。
+开工前先翻 `~/.cache/grilling/<workspace-name>/` 下的既有记录，按文件名挑与本议题相关的读完，`~/.cache/grilling/` 根目录直接放着的记录也一并看。能沿用的敲定决策记为既定前提，与当前事实或目标冲突的旧决策放进第一轮请用户重定。记录只作参考，事实以当前环境为准。
 
 以**轮（rounds）**为单位推进这棵树。**前沿（frontier）**指所有前置条件已经敲定的决策，也就是你**现在**能问的问题。每一轮问完整个前沿并给出推荐答案，然后停下等回答；答案回来再进入下一轮。
 
